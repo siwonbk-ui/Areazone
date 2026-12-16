@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2026-12-16T01:11:58+00:00",
+    "lastAttemptAt": "2026-12-16T12:24:42+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,26 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2026-12-16T01:11:58+00:00",
-    "lastSuccessAt": "2026-12-16T01:11:58+00:00",
+    "lastAttemptAt": "2026-12-16T12:24:42+00:00",
+    "lastSuccessAt": "2026-12-16T12:24:42+00:00",
     "events": [
+      {
+        "id": "cdf93c260d05e145f785ecb7",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ต.หมอกจำแป่ อ.เมืองแม่ฮ่องสอน จ.แม่ฮ่องสอน (19.432,97.920) ขนาด 1.9 วันที่ 16 ธันวาคม 2569 เวลา 17:43 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17583",
+        "publishedAt": "2026-12-16T10:43:44+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [
+          "แม่ฮ่องสอน"
+        ],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "3468b55aedbe7a7467607b5c",
         "sourceId": "tmd-earthquake",
@@ -171,24 +188,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "5cb9ef26029ec32c9226aad6",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ประเทศเมียนมา (18.315,97.554) ขนาด 1.8 วันที่ 15 ธันวาคม 2569 เวลา 01:47 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17573",
-        "publishedAt": "2026-12-14T18:47:45+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2026-12-15T20:45:30+00:00"
+    "newestPublishedAt": "2026-12-16T10:43:44+00:00"
   }
 }
