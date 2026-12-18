@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2026-12-18T13:52:56+00:00",
+    "lastAttemptAt": "2026-12-18T18:55:08+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,24 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2026-12-18T13:52:56+00:00",
-    "lastSuccessAt": "2026-12-18T13:52:56+00:00",
+    "lastAttemptAt": "2026-12-18T18:55:08+00:00",
+    "lastSuccessAt": "2026-12-18T18:55:08+00:00",
     "events": [
+      {
+        "id": "29eed96176aba11ad9e46322",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศเมียนมา (20.324,97.898) ขนาด 2.5 วันที่ 18 ธันวาคม 2569 เวลา 21:11 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17588",
+        "publishedAt": "2026-12-18T14:11:28+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "4968b9982146a2cc98e0cb95",
         "sourceId": "tmd-earthquake",
@@ -173,26 +188,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "651423a0cf4e8d178c453479",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ต.แม่วะ อ.เถิน จ.ลำปาง (17.476,99.262) ขนาด 2.0 วันที่ 15 ธันวาคม 2569 เวลา 18:06 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17578",
-        "publishedAt": "2026-12-15T11:06:56+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [
-          "ลำปาง"
-        ],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2026-12-18T00:12:58+00:00"
+    "newestPublishedAt": "2026-12-18T14:11:28+00:00"
   }
 }
