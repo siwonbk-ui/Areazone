@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2026-12-20T13:19:39+00:00",
+    "lastAttemptAt": "2026-12-20T18:22:52+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,24 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2026-12-20T13:19:39+00:00",
-    "lastSuccessAt": "2026-12-20T13:19:39+00:00",
+    "lastAttemptAt": "2026-12-20T18:22:52+00:00",
+    "lastSuccessAt": "2026-12-20T18:22:52+00:00",
     "events": [
+      {
+        "id": "7af491ebf1e05146a42b99d4",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศเมียนมา (20.334,99.166) ขนาด 1.8 วันที่ 20 ธันวาคม 2569 เวลา 21:47 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17601",
+        "publishedAt": "2026-12-20T14:47:43+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "7b509cbcfe24d73ae489b1fd",
         "sourceId": "tmd-earthquake",
@@ -169,24 +184,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "51beed89f50b40721030de99",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ใกล้ชายฝั่งตะวันตกทางตอนใต้ของประเทศเมียนมา (16.793,95.851) ขนาด 4.8 วันที่ 19 ธันวาคม 2569 เวลา 11:00 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17591",
-        "publishedAt": "2026-12-19T04:00:36+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2026-12-20T04:08:12+00:00"
+    "newestPublishedAt": "2026-12-20T14:47:43+00:00"
   }
 }
