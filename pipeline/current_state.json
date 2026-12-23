@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2026-12-23T09:59:39+00:00",
+    "lastAttemptAt": "2026-12-23T17:17:28+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,39 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2026-12-23T09:59:39+00:00",
-    "lastSuccessAt": "2026-12-23T09:59:39+00:00",
+    "lastAttemptAt": "2026-12-23T17:17:28+00:00",
+    "lastSuccessAt": "2026-12-23T17:17:28+00:00",
     "events": [
+      {
+        "id": "3f57e89b7619d1c854297eac",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศเมียนมา (21.250,93.771) ขนาด 3.5 วันที่ 23 ธันวาคม 2569 เวลา 19:48 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17614",
+        "publishedAt": "2026-12-23T12:48:04+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
+      {
+        "id": "075394bd327b27b76b37bf3f",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศลาว (19.887,101.026) ขนาด 1.8 วันที่ 23 ธันวาคม 2569 เวลา 17:53 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17613",
+        "publishedAt": "2026-12-23T10:53:01+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "51bde9a8f8570186a8932aa5",
         "sourceId": "tmd-earthquake",
@@ -152,41 +182,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "5cd1118afd2d489e71dc1521",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ต.แม่นาเติง อ.ปาย จ.แม่ฮ่องสอน (19.477,98.373) ขนาด 1.8 วันที่ 21 ธันวาคม 2569 เวลา 19:47 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17604",
-        "publishedAt": "2026-12-21T12:47:26+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [
-          "แม่ฮ่องสอน"
-        ],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "4be0a2b35804c893da5876c8",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ประเทศเมียนมา (19.933,98.741) ขนาด 1.7 วันที่ 21 ธันวาคม 2569 เวลา 17:51 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17603",
-        "publishedAt": "2026-12-21T10:51:44+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2026-12-22T18:15:55+00:00"
+    "newestPublishedAt": "2026-12-23T12:48:04+00:00"
   }
 }
