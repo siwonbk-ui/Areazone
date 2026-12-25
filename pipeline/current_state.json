@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2026-12-25T17:46:14+00:00",
+    "lastAttemptAt": "2026-12-25T22:55:35+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,8 +30,8 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2026-12-25T17:46:14+00:00",
-    "lastSuccessAt": "2026-12-25T17:46:14+00:00",
+    "lastAttemptAt": "2026-12-25T22:55:35+00:00",
+    "lastSuccessAt": "2026-12-25T22:55:35+00:00",
     "events": [
       {
         "id": "ba18001ed951e0709aa9d00f",
