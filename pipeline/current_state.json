@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2026-12-27T07:15:21+00:00",
+    "lastAttemptAt": "2026-12-27T14:38:24+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,39 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2026-12-27T07:15:21+00:00",
-    "lastSuccessAt": "2026-12-27T07:15:21+00:00",
+    "lastAttemptAt": "2026-12-27T14:38:24+00:00",
+    "lastSuccessAt": "2026-12-27T14:38:24+00:00",
     "events": [
+      {
+        "id": "c1268d7acf541cfa65e4443b",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศเมียนมา (20.870,99.088) ขนาด 2.9 วันที่ 27 ธันวาคม 2569 เวลา 19:32 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17626",
+        "publishedAt": "2026-12-27T12:32:42+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
+      {
+        "id": "42f16205d0b5a1145458d707",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศลาว (20.089,101.058) ขนาด 1.8 วันที่ 27 ธันวาคม 2569 เวลา 17:46 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17625",
+        "publishedAt": "2026-12-27T10:46:26+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "be77aebd3fd1056e243d102f",
         "sourceId": "tmd-earthquake",
@@ -152,41 +182,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "5404af1e071960bb3b1d86a7",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ต.ไทรโยค อ.ไทรโยค จ.กาญจนบุรี (14.480,98.878) ขนาด 2.4 วันที่ 24 ธันวาคม 2569 เวลา 03:30 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17616",
-        "publishedAt": "2026-12-23T20:30:29+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [
-          "กาญจนบุรี"
-        ],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "6c0ab0a0d9f9937cb6598933",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว พรมแดนประเทศเมียนมา - ประเทศจีน (22.545,99.822) ขนาด 3.2 วันที่ 24 ธันวาคม 2569 เวลา 01:00 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17615",
-        "publishedAt": "2026-12-23T18:00:47+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2026-12-27T02:26:10+00:00"
+    "newestPublishedAt": "2026-12-27T12:32:42+00:00"
   }
 }
