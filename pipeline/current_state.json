@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2026-12-28T17:50:13+00:00",
+    "lastAttemptAt": "2026-12-29T01:54:20+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,41 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2026-12-28T17:50:13+00:00",
-    "lastSuccessAt": "2026-12-28T17:50:13+00:00",
+    "lastAttemptAt": "2026-12-29T01:54:20+00:00",
+    "lastSuccessAt": "2026-12-29T01:54:20+00:00",
     "events": [
+      {
+        "id": "1e76a4ffab3fea9f1b9dd7b8",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศเมียนมา (20.525,98.833) ขนาด 1.7 วันที่ 29 ธันวาคม 2569 เวลา 03:26 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17632",
+        "publishedAt": "2026-12-28T20:26:04+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
+      {
+        "id": "68afa628b277bf77860e7120",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ต.เขาพัง อ.บ้านตาขุน จ.สุราษฎร์ธานี (9.106,98.621) ขนาด 2.1 วันที่ 29 ธันวาคม 2569 เวลา 00:27 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17631",
+        "publishedAt": "2026-12-28T17:27:48+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [
+          "สุราษฎร์ธานี"
+        ],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "d66a18aad909f6eb5c568796",
         "sourceId": "tmd-earthquake",
@@ -152,39 +184,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "f38c9b6adc8b21b766b13147",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว มณฑลยูนนาน, ประเทศจีน (21.701,101.231) ขนาด 2.8 วันที่ 26 ธันวาคม 2569 เวลา 18:47 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17622",
-        "publishedAt": "2026-12-26T11:47:19+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "f541d86dfa6a54cee38af6ce",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ประเทศลาว (19.625,101.155) ขนาด 1.7 วันที่ 26 ธันวาคม 2569 เวลา 14:34 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17621",
-        "publishedAt": "2026-12-26T07:34:32+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2026-12-28T10:49:21+00:00"
+    "newestPublishedAt": "2026-12-28T20:26:04+00:00"
   }
 }
