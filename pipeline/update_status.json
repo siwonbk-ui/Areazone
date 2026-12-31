@@ -1,13 +1,13 @@
 {
-  "baselineCheckDay": "2026-12-31",
-  "baselineCheckedAt": "2026-12-30T21:24:27+00:00",
+  "baselineCheckDay": "2027-01-01",
+  "baselineCheckedAt": "2026-12-31T18:46:06+00:00",
   "baselineStatus": "ok",
   "baselineError": null,
   "currentSources": {
     "dmr": "stale",
     "tmd-earthquake": "ok"
   },
-  "checkedAt": "2026-12-31T10:55:48+00:00",
+  "checkedAt": "2026-12-31T18:46:14+00:00",
   "status": "degraded",
   "review": {
     "status": "pending_review",
