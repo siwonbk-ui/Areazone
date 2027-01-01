@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2026-12-31T18:46:12+00:00",
+    "lastAttemptAt": "2027-01-01T00:35:26+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,26 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2026-12-31T18:46:12+00:00",
-    "lastSuccessAt": "2026-12-31T18:46:12+00:00",
+    "lastAttemptAt": "2027-01-01T00:35:26+00:00",
+    "lastSuccessAt": "2027-01-01T00:35:26+00:00",
     "events": [
+      {
+        "id": "1d852e85d201185e78e493ea",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ต.น้ำมวบ อ.เวียงสา จ.น่าน (18.488,101.055) ขนาด 1.4 วันที่ 1 มกราคม 2570 เวลา 05:00 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17644",
+        "publishedAt": "2026-12-31T22:00:16+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [
+          "น่าน"
+        ],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "6657e868ede3ad78ea051594",
         "sourceId": "tmd-earthquake",
@@ -173,24 +190,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "815097496f31aaf9eb195dcf",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ประเทศลาว (19.143,102.846) ขนาด 2.1 วันที่ 29 ธันวาคม 2569 เวลา 17:09 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17634",
-        "publishedAt": "2026-12-29T10:09:10+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2026-12-30T11:39:45+00:00"
+    "newestPublishedAt": "2026-12-31T22:00:16+00:00"
   }
 }
