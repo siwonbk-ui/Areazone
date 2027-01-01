@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2027-01-01T17:25:12+00:00",
+    "lastAttemptAt": "2027-01-01T23:37:54+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,39 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2027-01-01T17:25:12+00:00",
-    "lastSuccessAt": "2027-01-01T17:25:12+00:00",
+    "lastAttemptAt": "2027-01-01T23:37:54+00:00",
+    "lastSuccessAt": "2027-01-01T23:37:54+00:00",
     "events": [
+      {
+        "id": "91c50c2288dbf5a4cb80af1c",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศเมียนมา (20.023,97.984) ขนาด 1.5 วันที่ 2 มกราคม 2570 เวลา 05:10 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17653",
+        "publishedAt": "2027-01-01T22:10:34+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
+      {
+        "id": "9aea23dc843fea28f6d347f1",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศเมียนมา (20.079,97.953) ขนาด 1.9 วันที่ 2 มกราคม 2570 เวลา 02:33 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17652",
+        "publishedAt": "2027-01-01T19:33:21+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "2b40236bfb1ef98191ae004b",
         "sourceId": "tmd-earthquake",
@@ -154,43 +184,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "6657e868ede3ad78ea051594",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ต.แม่กาษา อ.แม่สอด จ.ตาก (16.880,98.677) ขนาด 2.0 วันที่ 30 ธันวาคม 2569 เวลา 18:39 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17643",
-        "publishedAt": "2026-12-30T11:39:45+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [
-          "ตาก"
-        ],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "fc5cfae6b014ba1111d002d6",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ต.ห้วยโก๋น อ.เฉลิมพระเกียรติ จ.น่าน (19.596,100.974) ขนาด 1.9 วันที่ 30 ธันวาคม 2569 เวลา 15:41 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17642",
-        "publishedAt": "2026-12-30T08:41:12+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [
-          "น่าน"
-        ],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2027-01-01T17:14:23+00:00"
+    "newestPublishedAt": "2027-01-01T22:10:34+00:00"
   }
 }
