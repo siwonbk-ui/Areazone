@@ -12,7 +12,7 @@
     "staleHours": 48,
     "intervalHours": 30,
     "fetchIntervalHours": 1,
-    "lastAttemptAt": "2027-01-01T23:37:54+00:00",
+    "lastAttemptAt": "2027-01-02T06:15:49+00:00",
     "lastSuccessAt": "2026-10-17T04:00:09+00:00",
     "events": [],
     "status": "stale",
@@ -30,9 +30,24 @@
     ],
     "intervalHours": 2,
     "staleHours": 48,
-    "lastAttemptAt": "2027-01-01T23:37:54+00:00",
-    "lastSuccessAt": "2027-01-01T23:37:54+00:00",
+    "lastAttemptAt": "2027-01-02T06:15:49+00:00",
+    "lastSuccessAt": "2027-01-02T06:15:49+00:00",
     "events": [
+      {
+        "id": "ce7294533e86df666fb21cf0",
+        "sourceId": "tmd-earthquake",
+        "title": "แผ่นดินไหว ประเทศเมียนมา (19.916,98.051) ขนาด 1.9 วันที่ 2 มกราคม 2570 เวลา 10:34 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
+        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17654",
+        "publishedAt": "2027-01-02T03:34:23+00:00",
+        "hazards": [
+          "eq"
+        ],
+        "mentionedProvinces": [],
+        "areaStatus": "not_verified",
+        "verification": "official_feed",
+        "impactConfirmed": false,
+        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
+      },
       {
         "id": "91c50c2288dbf5a4cb80af1c",
         "sourceId": "tmd-earthquake",
@@ -167,26 +182,9 @@
         "verification": "official_feed",
         "impactConfirmed": false,
         "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
-      },
-      {
-        "id": "1d852e85d201185e78e493ea",
-        "sourceId": "tmd-earthquake",
-        "title": "แผ่นดินไหว ต.น้ำมวบ อ.เวียงสา จ.น่าน (18.488,101.055) ขนาด 1.4 วันที่ 1 มกราคม 2570 เวลา 05:00 น. ตามเวลาประเทศไทย [TMD] #แผ่นดินไหว #กองเฝ้าระวังแผ่นดินไหว #earthquaketmd",
-        "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17644",
-        "publishedAt": "2026-12-31T22:00:16+00:00",
-        "hazards": [
-          "eq"
-        ],
-        "mentionedProvinces": [
-          "น่าน"
-        ],
-        "areaStatus": "not_verified",
-        "verification": "official_feed",
-        "impactConfirmed": false,
-        "note": "ตรวจแหล่งเผยแพร่และวันเวลาแล้ว; ยังไม่ยืนยันขอบเขตผลกระทบหรือความเสียหายรายพื้นที่"
       }
     ],
     "status": "ok",
-    "newestPublishedAt": "2027-01-01T22:10:34+00:00"
+    "newestPublishedAt": "2027-01-02T03:34:23+00:00"
   }
 }
